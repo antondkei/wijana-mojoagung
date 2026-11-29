@@ -181,7 +181,7 @@ body {
 .hero-container {
   position: relative;
   z-index: 3;
-  max-width: 1200px;
+  max-width: var(--container-xxl);
   margin: auto;
   padding: 80px 20px 80px;
   display: flex;
