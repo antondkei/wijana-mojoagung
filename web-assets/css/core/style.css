@@ -81,7 +81,7 @@ body.homepage #wrapper {
 }
 
 body.homepage .homepage-layout {
-  max-width: 1200px;
+  max-width: var(--container-xxl);
   margin: auto;
 }
 
@@ -715,7 +715,7 @@ body {
 
 .gallery-slider {
   position: relative;
-  max-width: 1200px;
+  max-width: var(--container-xxl);
   margin: auto;
   margin-top: 60px;
   overflow: visible;
@@ -888,7 +888,7 @@ body {
 }
 
 .news-container {
-  max-width: 1200px;
+  max-width: var(--container-xxl);
   margin: auto;
 }
 
