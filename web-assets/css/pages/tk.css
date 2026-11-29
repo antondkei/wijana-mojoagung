@@ -679,6 +679,8 @@ KEYFRAMES
 
   #wimo .tk-hero-sticker-one small {
     font-size: 10px;
+    margin-top:0;
+    font-weight: 500;
   }
 
   #wimo .tk-hero-sticker-two {
