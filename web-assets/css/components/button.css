@@ -124,7 +124,6 @@
 .btn-outline:hover {
   background-color: var(--color-primary);
   transition: var(--transition-premium);
-  color: var(--color-white);
 }
 
 /* Extra: Outline White (Untuk Background Gelap/Hero Section) */
