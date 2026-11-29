@@ -310,7 +310,7 @@ body {
 }
 
 .about-container {
-  max-width: 1150px;
+  max-width: var(--container-xxl);
   margin: auto;
   display: grid;
   grid-template-columns: 1.1fr 1fr;
