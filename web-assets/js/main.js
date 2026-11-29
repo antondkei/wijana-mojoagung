@@ -50,6 +50,49 @@
     revealElements.forEach(el => observer.observe(el));
   });
 
+// Bounce Animations
+
+// =========================================
+// TK BOUNCE REVEAL ANIMATIONS
+// =========================================
+
+document.addEventListener("DOMContentLoaded", function() {
+
+  const tkWrapper = document.querySelector("#wimo");
+
+  // Jalankan hanya jika halaman TK ditemukan
+  if (!tkWrapper) return;
+
+  const observerOptions = {
+    root: null,
+    rootMargin: "0px",
+    threshold: 0.15
+  };
+
+  const observer = new IntersectionObserver((entries, observer) => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+
+      }
+
+    });
+
+  }, observerOptions);
+
+  // Hanya elemen Bounce Reveal di dalam #wimo
+  const bounceElements = tkWrapper.querySelectorAll(
+    ".reveal-bounce, .stagger-bounce"
+  );
+
+  bounceElements.forEach(el => observer.observe(el));
+
+});
+
 
 /* =========================================
    TUITION LEVEL TABS

@@ -1,0 +1,3942 @@
+/* =====================================================
+   WIJANA PRESCHOOL & KINDERGARTEN
+   HERO SECTION
+   Design: Modern Playful Education (Brand Aligned)
+===================================================== */
+
+
+/* =====================================================
+1. HERO BASE
+===================================================== */
+
+#wimo .tk-hero {
+  --hero-blue: var(--color-primary);
+  --hero-blue-dark: var(--color-primary-dark);
+  --hero-orange: var(--color-accent);
+  --hero-yellow: var(--color-yellow);
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 100px 0 115px;
+
+  background: var(--color-surface-soft);
+  color: var(--color-text);
+}
+
+
+/* =====================================================
+02. HERO LAYOUT
+===================================================== */
+
+#wimo .tk-hero-grid {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+
+  align-items: center;
+  gap: 60px;
+}
+
+
+/* =====================================================
+03. HERO CONTENT
+===================================================== */
+
+#wimo .tk-hero-content {
+  position: relative;
+  z-index: 3;
+
+  max-width: 620px;
+}
+
+#wimo .tk-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 26px;
+  padding: 9px 18px;
+
+  background: var(--color-white);
+  border: 1.5px solid var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-primary);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 12px rgba(0, 68, 131, 0.05);
+}
+
+#wimo .tk-eyebrow-dot {
+  width: 9px;
+  height: 9px;
+
+  flex-shrink: 0;
+
+  background: var(--color-secondary);
+  border-radius: 50%;
+
+  box-shadow: 0 0 0 4px var(--color-secondary-light);
+}
+
+
+/* =====================================================
+04. HERO HEADING
+===================================================== */
+
+#wimo .tk-hero h1 {
+  max-width: 650px;
+
+  margin: 0 0 24px;
+
+  font-family: var(--font-header);
+  font-size: clamp(2.7rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -0.04em;
+
+  color: var(--color-primary-dark);
+}
+
+#wimo .tk-hero h1 span {
+  position: relative;
+  display: inline-block;
+
+  color: var(--color-primary);
+}
+
+
+
+
+/* =====================================================
+05. HERO DESCRIPTION
+===================================================== */
+
+#wimo .tk-hero-description {
+  max-width: 540px;
+
+  margin: 0 0 32px;
+
+  color: var(--color-text-soft);
+  font-size: var(--fs-lead);
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+
+/* =====================================================
+06. HERO ACTIONS
+===================================================== */
+
+#wimo .tk-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+
+  margin-bottom: 36px;
+}
+
+#wimo .tk-hero-actions .btn {
+  min-height: 54px;
+  padding: 15px 30px;
+
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(0, 68, 131, 0.16);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+}
+
+#wimo .tk-hero-actions .btn:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+
+/* Secondary Text Link */
+
+#wimo .tk-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  color: var(--color-primary);
+  font-size: var(--fs-body);
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: var(--transition-fast);
+}
+
+#wimo .tk-text-link span {
+  display: inline-block;
+  font-size: 1.2rem;
+
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-text-link:hover {
+  color: var(--color-secondary);
+}
+
+#wimo .tk-text-link:hover span {
+  transform: translate(4px, -3px);
+}
+
+
+/* =====================================================
+07. HERO NOTE
+===================================================== */
+
+#wimo .tk-hero-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 6px 15px 6px 7px;
+  background: var(--color-white);
+  border: 1px solid var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-text-soft);
+  font-size: var(--fs-small);
+  font-weight: 500;
+}
+
+#wimo .tk-hero-note-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 28px;
+  height: 28px;
+
+  background: var(--color-secondary-light);
+  border-radius: 50%;
+
+  color: var(--color-primary);
+}
+
+#wimo .tk-hero-note-icon svg {
+  display: block;
+  width: 14px;
+  height: 14px;
+}
+
+
+/* =====================================================
+08. HERO VISUAL
+===================================================== */
+
+#wimo .tk-hero-visual {
+  position: relative;
+
+  width: 100%;
+  max-width: 570px;
+
+  min-height: 550px;
+  margin-left: auto;
+}
+
+#wimo .tk-hero-doodle-path {
+  position: absolute;
+  top: -15px;
+  right: -5px;
+  z-index: 1;
+
+  width: 88%;
+  height: auto;
+
+  color: var(--color-secondary);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+
+/* Main Image */
+
+#wimo .tk-hero-image-main {
+  position: absolute;
+  z-index: 2;
+
+  top: 20px;
+  right: 25px;
+
+  width: 82%;
+  height: 490px;
+
+  overflow: hidden;
+
+  background: var(--color-secondary-light);
+
+  border: 6px solid var(--color-white);
+  border-radius: 46% 44% 28px 46%;
+
+  box-shadow: var(--shadow-premium);
+}
+
+#wimo .tk-hero-image-main img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.8s ease;
+}
+
+#wimo .tk-hero-visual:hover .tk-hero-image-main img {
+  transform: scale(1.035);
+}
+
+
+/* Secondary Image */
+
+#wimo .tk-hero-image-small {
+  position: absolute;
+  z-index: 3;
+
+  left: 0;
+  bottom: 12px;
+
+  width: 44%;
+  height: 205px;
+
+  overflow: hidden;
+
+  background: var(--color-secondary-light);
+
+  border: 7px solid var(--color-white);
+  border-radius: 24px 64px 24px 24px;
+
+  box-shadow: var(--shadow-premium);
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-hero-visual:hover .tk-hero-image-small {
+  transform: translateY(-4px) rotate(-1.5deg);
+}
+
+#wimo .tk-hero-image-small img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+
+/* =====================================================
+09. HERO STICKERS
+===================================================== */
+
+#wimo .tk-hero-sticker {
+  position: absolute;
+  z-index: 4;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border: 4px solid var(--color-white);
+  box-shadow: var(--shadow-premium);
+}
+
+
+/* Little Steps Sticker */
+
+#wimo .tk-hero-sticker-one {
+  top: 32px;
+  left: -35px;
+
+  width: 136px;
+  height: 136px;
+
+  padding: 15px;
+
+  background: var(--color-primary);
+  color: var(--color-white);
+
+  border-radius: 50%;
+
+  transform: rotate(-9deg);
+  animation: tkFloatSlow 5.5s ease-in-out infinite;
+}
+
+#wimo .tk-hero-sticker-one svg {
+  width: 26px;
+  height: 26px;
+
+  margin-bottom: 5px;
+  color: var(--color-yellow);
+}
+
+#wimo .tk-hero-sticker-one strong {
+  font-family: var(--font-header);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+#wimo .tk-hero-sticker-one small {
+  margin-top: 3px;
+
+  color: var(--color-secondary-light);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* Heart Sticker */
+
+#wimo .tk-hero-sticker-two {
+  right: 2px;
+  bottom: 68px;
+
+  width: 72px;
+  height: 72px;
+
+  background: var(--color-secondary);
+  color: var(--color-white);
+
+  border-radius: 50%;
+
+  transform: rotate(10deg);
+  animation: tkFloatReverse 4.8s ease-in-out infinite;
+}
+
+#wimo .tk-hero-sticker-two svg {
+  width: 28px;
+  height: 28px;
+}
+
+
+/* =====================================================
+10. ORGANIC DECORATIONS
+===================================================== */
+
+#wimo .tk-hero-decoration {
+  position: absolute;
+  z-index: 0;
+
+  pointer-events: none;
+}
+
+
+/* Blue Organic Shape */
+
+#wimo .tk-hero-decoration-one {
+  top: 8%;
+  right: -100px;
+
+  width: 280px;
+  height: 280px;
+
+  background: var(--color-secondary-light);
+  opacity: 0.65;
+
+  border-radius: 58% 42% 64% 36%;
+  transform: rotate(35deg);
+}
+
+
+/* Secondary Circle */
+
+#wimo .tk-hero-decoration-two {
+  bottom: 5%;
+  left: -80px;
+
+  width: 175px;
+  height: 175px;
+
+  background: var(--color-secondary-light);
+  opacity: 0.5;
+
+  border-radius: 50%;
+}
+
+
+/* Accent Confetti Dot */
+
+#wimo .tk-hero-decoration-three {
+  top: 15%;
+  left: 46%;
+
+  width: 24px;
+  height: 24px;
+
+  background: var(--color-accent);
+  border: 3px solid var(--color-white);
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(242, 140, 40, 0.15);
+}
+
+
+/* =====================================================
+11. HERO BOTTOM SHAPE
+===================================================== */
+
+#wimo .tk-hero-bottom-shape {
+  position: absolute;
+  z-index: 1;
+
+  bottom: -1px;
+  left: -2%;
+
+  width: 104%;
+  height: 48px;
+
+  background: var(--color-white);
+
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+
+/* =====================================================
+KEYFRAMES
+===================================================== */
+
+@keyframes tkFloatSlow {
+  0%, 100% {
+    transform: translateY(0) rotate(-9deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(-6deg);
+  }
+}
+
+@keyframes tkFloatReverse {
+  0%, 100% {
+    transform: translateY(0) rotate(10deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(14deg);
+  }
+}
+
+
+/* =====================================================
+12. TABLET
+===================================================== */
+
+@media (max-width: 1024px) {
+
+  #wimo .tk-hero {
+    padding: 80px 0 90px;
+  }
+
+  #wimo .tk-hero-grid {
+    grid-template-columns: 1fr 0.9fr;
+    gap: 35px;
+  }
+
+  #wimo .tk-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+  }
+
+  #wimo .tk-hero-visual {
+    min-height: 470px;
+  }
+
+  #wimo .tk-hero-image-main {
+    height: 420px;
+    width: 85%;
+  }
+
+  #wimo .tk-hero-image-small {
+    height: 165px;
+  }
+
+  #wimo .tk-hero-sticker-one {
+    width: 114px;
+    height: 114px;
+    left: -10px;
+  }
+
+  #wimo .tk-hero-sticker-two {
+    width: 60px;
+    height: 60px;
+  }
+
+}
+
+
+/* =====================================================
+13. MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+  #wimo .tk-hero {
+    padding: 65px 0 75px;
+  }
+
+  #wimo .tk-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  #wimo .tk-hero-content {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  #wimo .tk-eyebrow {
+    margin-bottom: 20px;
+    font-size: 12px;
+  }
+
+  #wimo .tk-hero h1 {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+
+    font-size: clamp(2.3rem, 8vw, 3.3rem);
+    line-height: 1.15;
+  }
+
+  #wimo .tk-hero h1 span::after {
+    right: 0;
+    height: 6px;
+  }
+
+  #wimo .tk-hero-description {
+    margin-left: auto;
+    margin-right: auto;
+
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  #wimo .tk-hero-actions {
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 25px;
+  }
+
+  #wimo .tk-hero-actions .btn {
+    width: auto;
+  }
+
+  #wimo .tk-hero-note {
+    justify-content: center;
+  }
+
+  #wimo .tk-hero-visual {
+    width: 100%;
+    max-width: 480px;
+
+    min-height: 420px;
+    margin: 0 auto;
+  }
+
+  #wimo .tk-hero-image-main {
+    top: 20px;
+    right: 15px;
+
+    width: 82%;
+    height: 370px;
+    border-width: 5px;
+  }
+
+  #wimo .tk-hero-image-small {
+    left: 0;
+    bottom: 0;
+
+    width: 42%;
+    height: 145px;
+
+    border-width: 5px;
+  }
+
+  #wimo .tk-hero-sticker-one {
+    top: 5px;
+    left: 0;
+
+    width: 98px;
+    height: 98px;
+    border-width: 3px;
+  }
+
+  #wimo .tk-hero-sticker-one svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  #wimo .tk-hero-sticker-one strong {
+    font-size: 12px;
+  }
+
+  #wimo .tk-hero-sticker-one small {
+    font-size: 10px;
+  }
+
+  #wimo .tk-hero-sticker-two {
+    right: 0;
+    bottom: 40px;
+
+    width: 52px;
+    height: 52px;
+    border-width: 3px;
+  }
+
+  #wimo .tk-hero-sticker-two svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  #wimo .tk-hero-decoration-one {
+    right: -150px;
+  }
+
+  #wimo .tk-hero-decoration-three {
+    left: auto;
+    right: 12%;
+  }
+
+}
+
+
+/* =====================================================
+14. SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+  #wimo .tk-hero {
+    padding: 55px 0 65px;
+  }
+
+  #wimo .tk-hero h1 {
+    font-size: 2.25rem;
+  }
+
+  #wimo .tk-hero-description {
+    font-size: 0.95rem;
+  }
+
+  #wimo .tk-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+  }
+
+  #wimo .tk-hero-actions .btn {
+    width: 100%;
+  }
+
+  #wimo .tk-hero-actions .tk-text-link {
+    justify-content: center;
+  }
+
+  #wimo .tk-hero-visual {
+    min-height: 345px;
+  }
+
+  #wimo .tk-hero-image-main {
+    height: 310px;
+    width: 84%;
+    right: 8px;
+  }
+
+  #wimo .tk-hero-image-small {
+    height: 120px;
+    width: 43%;
+  }
+
+  #wimo .tk-hero-sticker-one {
+    width: 84px;
+    height: 84px;
+  }
+
+  #wimo .tk-hero-sticker-two {
+    bottom: 25px;
+    width: 44px;
+    height: 44px;
+  }
+
+  #wimo .tk-hero-bottom-shape {
+    height: 25px;
+  }
+
+}
+
+
+/* =====================================================
+15. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #wimo .tk-hero *,
+  #wimo .tk-hero *::before,
+  #wimo .tk-hero *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+}
+
+/* =====================================================
+   WIJANA PRESCHOOL & KINDERGARTEN
+   SECTION 02 — WELCOME TO WIJANA
+   Design: Modern Playful Education (Brand Aligned)
+===================================================== */
+
+
+/* =====================================================
+1. SECTION BASE
+===================================================== */
+
+#wimo .tk-welcome {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 110px 0 120px;
+
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+
+/* =====================================================
+02. GRID LAYOUT
+===================================================== */
+
+#wimo .tk-welcome-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+  gap: 90px;
+}
+
+
+/* =====================================================
+03. VISUAL AREA
+===================================================== */
+
+#wimo .tk-welcome-visual {
+  position: relative;
+
+  width: 100%;
+  max-width: 560px;
+
+  min-height: 500px;
+}
+
+
+/* Main Image */
+
+#wimo .tk-welcome-image {
+  position: relative;
+  z-index: 2;
+
+  width: 88%;
+  height: 460px;
+
+  overflow: hidden;
+
+  background: var(--color-secondary-light);
+
+  /* Sudut lebih lembut & ramah anak, selaras dengan Hero */
+  border: 7px solid var(--color-surface-soft);
+  border-radius: 28px 44% 28px 44%;
+
+  box-shadow: var(--shadow-premium);
+}
+
+#wimo .tk-welcome-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.8s ease;
+}
+
+#wimo .tk-welcome-visual:hover .tk-welcome-image img {
+  transform: scale(1.035);
+}
+
+
+/* =====================================================
+04. DECORATIVE LABEL (DIE-CUT STICKER STYLE)
+===================================================== */
+
+#wimo .tk-welcome-label {
+  position: absolute;
+  z-index: 4;
+
+  right: 0;
+  bottom: 35px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 155px;
+  height: 155px;
+
+  padding: 18px;
+
+  background: var(--color-primary);
+  color: var(--color-white);
+
+  border: 6px solid var(--color-white);
+  border-radius: 50%;
+
+  box-shadow: var(--shadow-premium);
+
+  transform: rotate(8deg);
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-welcome-visual:hover .tk-welcome-label {
+  transform: rotate(3deg) translateY(-6px) scale(1.03);
+}
+
+#wimo .tk-welcome-label span {
+  color: var(--color-secondary-light);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
+#wimo .tk-welcome-label strong {
+  display: block;
+
+  margin-top: 2px;
+
+  color: var(--color-yellow);
+  font-family: var(--font-header);
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+
+/* =====================================================
+05. ORGANIC DECORATION
+===================================================== */
+
+#wimo .tk-welcome-decoration {
+  position: absolute;
+  z-index: 1;
+
+  top: -35px;
+  left: -35px;
+
+  width: 190px;
+  height: 190px;
+
+  background: var(--color-secondary-light);
+  opacity: 0.65;
+
+  border-radius: 62% 38% 50% 50%;
+  transform: rotate(-25deg);
+}
+
+#wimo .tk-welcome-visual::after {
+  content: "";
+
+  position: absolute;
+  z-index: 0;
+
+  right: 15px;
+  top: 25px;
+
+  width: 90px;
+  height: 90px;
+
+  border: 3px dashed var(--color-secondary);
+  border-radius: 50%;
+
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+
+/* =====================================================
+06. CONTENT AREA
+===================================================== */
+
+#wimo .tk-welcome-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 560px;
+}
+
+
+/* Section Label */
+
+#wimo .tk-welcome-content .tk-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 22px;
+
+  color: var(--color-primary);
+
+  font-size: var(--fs-small);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+#wimo .tk-welcome-content .tk-section-label::before {
+  content: "";
+
+  display: inline-block;
+
+  width: 28px;
+  height: 4px;
+
+  background: var(--color-secondary);
+  border-radius: var(--radius-full);
+}
+
+
+/* Heading */
+
+#wimo .tk-welcome-content h2 {
+  max-width: 560px;
+
+  margin: 0 0 25px;
+
+  font-family: var(--font-header);
+  font-size: clamp(2rem, 3.5vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+
+  color: var(--color-primary-dark);
+}
+
+#wimo .tk-welcome-content h2 span {
+  position: relative;
+  display: inline-block;
+
+  color: var(--color-primary);
+}
+
+#wimo .tk-welcome-content h2 span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 6%;
+  bottom: -4px;
+  height: 8px;
+
+  background: var(--color-secondary-light);
+  border-radius: var(--radius-full);
+  z-index: -1;
+}
+
+/* Paragraph */
+
+#wimo .tk-welcome-content p {
+  margin: 0 0 18px;
+
+  color: var(--color-text-soft);
+
+  font-size: var(--fs-body);
+  line-height: 1.9;
+  font-weight: 400;
+}
+
+
+/* Text Link */
+
+#wimo .tk-welcome-content .tk-text-link {
+  margin-top: 12px;
+}
+
+
+/* =====================================================
+07. TABLET
+===================================================== */
+
+@media (max-width: 1024px) {
+
+  #wimo .tk-welcome {
+    padding: 90px 0 100px;
+  }
+
+  #wimo .tk-welcome-grid {
+    gap: 50px;
+  }
+
+  #wimo .tk-welcome-visual {
+    min-height: 430px;
+  }
+
+  #wimo .tk-welcome-image {
+    height: 390px;
+  }
+
+  #wimo .tk-welcome-label {
+    width: 130px;
+    height: 130px;
+    right: -5px;
+  }
+
+  #wimo .tk-welcome-label strong {
+    font-size: 20px;
+  }
+
+  #wimo .tk-welcome-content h2 {
+    font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+  }
+
+}
+
+
+/* =====================================================
+08. MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+  #wimo .tk-welcome {
+    padding: 75px 0 85px;
+  }
+
+  #wimo .tk-welcome-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  #wimo .tk-welcome-visual {
+    width: 100%;
+    max-width: 520px;
+
+    min-height: 390px;
+    margin: 0 auto;
+  }
+
+  #wimo .tk-welcome-image {
+    width: 88%;
+    height: 370px;
+  }
+
+  #wimo .tk-welcome-label {
+    width: 125px;
+    height: 125px;
+
+    right: 0;
+    bottom: 15px;
+  }
+
+  #wimo .tk-welcome-label span {
+    font-size: 12px;
+  }
+
+  #wimo .tk-welcome-label strong {
+    font-size: 19px;
+  }
+
+  #wimo .tk-welcome-content {
+    max-width: 620px;
+    margin: 0 auto;
+  }
+
+  #wimo .tk-welcome-content h2 {
+    font-size: clamp(2rem, 7vw, 2.7rem);
+  }
+
+  #wimo .tk-welcome-content h2 span::after {
+    height: 6px;
+  }
+
+}
+
+
+/* =====================================================
+09. SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+  #wimo .tk-welcome {
+    padding: 60px 0 70px;
+  }
+
+  #wimo .tk-welcome-grid {
+    gap: 35px;
+  }
+
+  #wimo .tk-welcome-visual {
+    min-height: 315px;
+  }
+
+  #wimo .tk-welcome-image {
+    width: 90%;
+    height: 300px;
+
+    border-width: 5px;
+  }
+
+  #wimo .tk-welcome-label {
+    width: 105px;
+    height: 105px;
+
+    right: 0;
+    bottom: 5px;
+
+    border-width: 4px;
+  }
+
+  #wimo .tk-welcome-label span {
+    font-size: 10px;
+  }
+
+  #wimo .tk-welcome-label strong {
+    font-size: 16px;
+  }
+
+  #wimo .tk-welcome-decoration {
+    top: -20px;
+    left: -20px;
+
+    width: 120px;
+    height: 120px;
+  }
+
+  #wimo .tk-welcome-visual::after {
+    width: 55px;
+    height: 55px;
+
+    right: 5px;
+    top: 10px;
+  }
+
+  #wimo .tk-welcome-content h2 {
+    font-size: 2rem;
+  }
+
+  #wimo .tk-welcome-content p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+}
+
+
+/* =====================================================
+10. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #wimo .tk-welcome *,
+  #wimo .tk-welcome *::before,
+  #wimo .tk-welcome *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+}
+
+/* =====================================================
+   WIJANA PRESCHOOL & KINDERGARTEN
+   OUR BELIEF SECTION
+   Design: Modern Playful Education (Brand Aligned)
+===================================================== */
+
+
+/* =====================================================
+1. BELIEF BASE
+===================================================== */
+
+#wimo .tk-belief {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 110px 0 115px;
+
+  background: var(--color-surface-soft);
+  color: var(--color-text);
+}
+
+
+/* =====================================================
+02. DECORATIVE SHAPES
+===================================================== */
+
+#wimo .tk-belief-decoration {
+  position: absolute;
+  z-index: -1;
+
+  pointer-events: none;
+}
+
+#wimo .tk-belief-decoration-one {
+  top: -100px;
+  left: -100px;
+
+  width: 320px;
+  height: 320px;
+
+  background: var(--color-secondary-light);
+  opacity: 0.65;
+  border-radius: 42% 58% 63% 37%;
+
+  transform: rotate(25deg);
+}
+
+#wimo .tk-belief-decoration-two {
+  right: -90px;
+  bottom: -120px;
+
+  width: 330px;
+  height: 330px;
+
+  background: var(--color-secondary-light);
+  opacity: 0.45;
+  border-radius: 50%;
+}
+
+
+/* =====================================================
+03. BELIEF INNER
+===================================================== */
+
+#wimo .tk-belief-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+
+/* =====================================================
+04. SECTION LABEL
+===================================================== */
+
+#wimo .tk-belief .tk-section-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  margin-bottom: 32px;
+  padding: 9px 18px;
+
+  background: var(--color-white);
+  border: 1.5px solid var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-primary);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(0, 68, 131, 0.05);
+}
+
+#wimo .tk-belief .tk-section-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+}
+
+
+/* =====================================================
+05. BELIEF QUOTE
+===================================================== */
+
+#wimo .tk-belief-quote {
+  position: relative;
+
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Lencana Stiker Tanda Kutip */
+#wimo .tk-quote-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 22px;
+  padding-top: 26px;
+
+  background: var(--color-primary);
+  color: var(--color-yellow);
+
+  border: 4px solid var(--color-white);
+  border-radius: 50%;
+  box-shadow: var(--shadow-premium);
+
+  font-family: Georgia, serif;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  transform: rotate(-6deg);
+}
+
+#wimo .tk-belief-quote h2 {
+  margin: 0 auto 24px;
+
+  color: var(--color-primary-dark);
+  font-family: var(--font-header);
+  font-size: clamp(2.3rem, 4.5vw, 3.8rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+#wimo .tk-belief-quote h2 span {
+  position: relative;
+  display: inline-block;
+  color: var(--color-primary);
+}
+
+#wimo .tk-belief-quote h2 span::after {
+  content: "";
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  bottom: -4px;
+  height: 8px;
+
+  background: var(--color-secondary-light);
+  border-radius: var(--radius-full);
+  z-index: -1;
+}
+
+#wimo .tk-belief-quote p {
+  max-width: 650px;
+  margin: 0 auto;
+
+  color: var(--color-text-soft);
+  font-size: var(--fs-lead);
+  line-height: 1.8;
+}
+
+#wimo .tk-belief-signature {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 28px;
+  padding: 7px 18px;
+
+  background: var(--color-white);
+  border: 1px solid var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-primary);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+06. BELIEF VALUES
+===================================================== */
+
+#wimo .tk-belief-values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 24px;
+  margin-top: 72px;
+}
+
+#wimo .tk-belief-value {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 36px 26px;
+
+  background: var(--color-white);
+  border: 2px solid var(--color-secondary-light);
+  border-radius: 26px;
+
+  box-shadow: var(--shadow-sm);
+
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.35s ease,
+              border-color 0.35s ease;
+}
+
+#wimo .tk-belief-value:hover {
+  transform: translateY(-7px);
+  border-color: var(--color-secondary);
+  box-shadow: var(--shadow-premium);
+}
+
+
+/* Value Icon (Soft Squircle Sticker Style) */
+
+#wimo .tk-value-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 62px;
+  height: 62px;
+  margin-bottom: 20px;
+
+  background: var(--color-secondary-light);
+  border: 4px solid var(--color-surface-soft);
+  border-radius: 22px;
+
+  color: var(--color-primary);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-belief-value:hover .tk-value-icon {
+  transform: scale(1.08) rotate(-5deg);
+}
+
+#wimo .tk-value-icon svg {
+  display: block;
+  width: 27px;
+  height: 27px;
+}
+
+
+/* Brand-Aligned Icon Variations */
+
+#wimo .tk-belief-value:nth-child(1) .tk-value-icon {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+#wimo .tk-belief-value:nth-child(2) .tk-value-icon {
+  background: var(--color-secondary);
+  color: var(--color-white);
+}
+
+#wimo .tk-belief-value:nth-child(3) .tk-value-icon {
+  background: var(--color-yellow-light);
+  color: var(--color-primary-dark);
+}
+
+
+/* Value Text */
+
+#wimo .tk-belief-value strong {
+  margin-bottom: 9px;
+
+  color: var(--color-primary-dark);
+  font-family: var(--font-header);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+#wimo .tk-belief-value p {
+  max-width: 240px;
+  margin: 0;
+
+  color: var(--color-text-soft);
+  font-size: var(--fs-small);
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+07. TABLET
+===================================================== */
+
+@media (max-width: 1024px) {
+
+  #wimo .tk-belief {
+    padding: 90px 0;
+  }
+
+  #wimo .tk-belief-values {
+    gap: 18px;
+    margin-top: 60px;
+  }
+
+  #wimo .tk-belief-value {
+    padding: 30px 20px;
+  }
+
+}
+
+
+/* =====================================================
+08. MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+  #wimo .tk-belief {
+    padding: 75px 0 80px;
+  }
+
+  #wimo .tk-belief-decoration-one {
+    width: 220px;
+    height: 220px;
+  }
+
+  #wimo .tk-belief-decoration-two {
+    width: 230px;
+    height: 230px;
+  }
+
+  #wimo .tk-belief .tk-section-label {
+    margin-bottom: 25px;
+  }
+
+  #wimo .tk-quote-mark {
+    width: 58px;
+    height: 58px;
+    padding-top: 22px;
+    font-size: 54px;
+  }
+
+  #wimo .tk-belief-quote h2 {
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
+
+  #wimo .tk-belief-quote h2 span::after {
+    height: 6px;
+  }
+
+  #wimo .tk-belief-quote p {
+    font-size: 1rem;
+  }
+
+  #wimo .tk-belief-values {
+    grid-template-columns: 1fr;
+    gap: 16px;
+
+    max-width: 440px;
+    margin: 50px auto 0;
+  }
+
+  #wimo .tk-belief-value {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    grid-template-rows: auto auto;
+
+    column-gap: 18px;
+    padding: 22px;
+
+    text-align: left;
+  }
+
+  #wimo .tk-value-icon {
+    grid-column: 1;
+    grid-row: 1 / 3;
+
+    width: 58px;
+    height: 58px;
+    margin: 0;
+  }
+
+  #wimo .tk-belief-value strong {
+    align-self: end;
+    margin-bottom: 4px;
+  }
+
+  #wimo .tk-belief-value p {
+    max-width: none;
+  }
+
+}
+
+
+/* =====================================================
+09. SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+  #wimo .tk-belief {
+    padding: 65px 0 70px;
+  }
+
+  #wimo .tk-belief-quote {
+    padding: 0 5px;
+  }
+
+  #wimo .tk-quote-mark {
+    width: 52px;
+    height: 52px;
+    padding-top: 20px;
+    font-size: 48px;
+  }
+
+  #wimo .tk-belief-quote h2 {
+    font-size: 2rem;
+  }
+
+  #wimo .tk-belief-quote p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  #wimo .tk-belief-values {
+    margin-top: 40px;
+  }
+
+  #wimo .tk-belief-value {
+    padding: 18px;
+    border-radius: 22px;
+  }
+
+}
+
+
+/* =====================================================
+10. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #wimo .tk-belief *,
+  #wimo .tk-belief *::before,
+  #wimo .tk-belief *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+}
+
+/* =====================================================
+   WIJANA PRESCHOOL & KINDERGARTEN
+   LEARNING EXPERIENCE SECTION
+   Design: Modern Playful Education (Brand Aligned)
+===================================================== */
+
+
+/* =====================================================
+1. EXPERIENCE BASE
+===================================================== */
+
+#wimo .tk-experience {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 110px 0 120px;
+
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+
+/* =====================================================
+02. SECTION HEADING
+===================================================== */
+
+#wimo .tk-experience .tk-section-heading {
+  max-width: 720px;
+  margin: 0 auto 60px;
+
+  text-align: center;
+}
+
+#wimo .tk-experience .tk-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 20px;
+  padding: 9px 18px;
+
+  background: var(--color-surface-soft);
+  border: 1.5px solid var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-primary);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(0, 68, 131, 0.05);
+}
+
+#wimo .tk-experience .tk-section-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+}
+
+#wimo .tk-experience .tk-section-heading h2 {
+  margin: 0 0 20px;
+
+  color: var(--color-primary-dark);
+  font-family: var(--font-header);
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+#wimo .tk-experience .tk-section-heading h2 span {
+  position: relative;
+  display: inline-block;
+
+  color: var(--color-primary);
+}
+
+#wimo .tk-experience .tk-section-heading h2 span::after {
+  content: "";
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  bottom: -4px;
+  height: 8px;
+
+  background: var(--color-secondary-light);
+  border-radius: var(--radius-full);
+  z-index: -1;
+}
+
+#wimo .tk-experience .tk-section-heading p {
+  max-width: 620px;
+  margin: 0 auto;
+
+  color: var(--color-text-soft);
+  font-size: var(--fs-lead);
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+03. EXPERIENCE GRID
+===================================================== */
+
+#wimo .tk-experience-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+
+  align-items: stretch;
+  gap: 24px;
+}
+
+
+/* =====================================================
+04. EXPERIENCE CARD
+===================================================== */
+
+#wimo .tk-experience-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  overflow: hidden;
+
+  background: var(--color-surface);
+  border: 2px solid var(--color-secondary-light);
+  border-radius: 28px;
+  box-shadow: var(--shadow-sm);
+
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.35s ease,
+              border-color 0.35s ease;
+}
+
+#wimo .tk-experience-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--color-secondary);
+  box-shadow: var(--shadow-premium-hover);
+}
+
+
+/* Featured Card */
+
+#wimo .tk-experience-card-featured {
+  background: var(--color-surface-soft);
+  border-color: var(--color-secondary);
+}
+
+#wimo .tk-experience-card-featured:hover {
+  border-color: var(--color-primary);
+}
+
+
+/* =====================================================
+05. EXPERIENCE IMAGE
+===================================================== */
+
+#wimo .tk-experience-image {
+  position: relative;
+  overflow: hidden;
+
+  width: 100%;
+  height: 250px;
+
+  background: var(--color-secondary-light);
+  border-radius: 0 0 24px 24px;
+}
+
+#wimo .tk-experience-card-featured .tk-experience-image {
+  height: 310px;
+}
+
+#wimo .tk-experience-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.7s ease;
+}
+
+#wimo .tk-experience-card:hover .tk-experience-image img {
+  transform: scale(1.05);
+}
+
+
+/* =====================================================
+06. EXPERIENCE CONTENT
+===================================================== */
+
+#wimo .tk-experience-content {
+  position: relative;
+
+  flex: 1;
+
+  padding: 26px 28px 32px;
+}
+
+/* Lencana Nomor Bergaya Stiker Kapsul */
+#wimo .tk-card-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 14px;
+  padding: 5px 14px;
+
+  background: var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-primary);
+  font-family: var(--font-header);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+#wimo .tk-experience-content h3 {
+  margin: 0 0 13px;
+
+  color: var(--color-primary-dark);
+  font-family: var(--font-header);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+#wimo .tk-experience-content p {
+  margin: 0;
+
+  color: var(--color-text-soft);
+  font-size: var(--fs-body);
+  line-height: 1.75;
+}
+
+
+/* =====================================================
+07. FEATURED CARD DETAILS
+===================================================== */
+
+#wimo .tk-experience-card-featured .tk-card-number {
+  background: var(--color-primary);
+  color: var(--color-yellow);
+}
+
+#wimo .tk-experience-card-featured .tk-experience-content {
+  padding: 30px 32px 36px;
+}
+
+#wimo .tk-experience-card-featured .tk-experience-content h3 {
+  font-size: 1.55rem;
+}
+
+
+/* =====================================================
+08. TABLET
+===================================================== */
+
+@media (max-width: 1024px) {
+
+  #wimo .tk-experience {
+    padding: 90px 0 100px;
+  }
+
+  #wimo .tk-experience-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  #wimo .tk-experience-card-featured {
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+  }
+
+  #wimo .tk-experience-card-featured .tk-experience-image {
+    height: 100%;
+    min-height: 280px;
+    border-radius: 0 24px 24px 0;
+  }
+
+  #wimo .tk-experience-card-featured .tk-experience-content {
+    align-self: center;
+  }
+
+  #wimo .tk-experience-image {
+    height: 230px;
+  }
+
+}
+
+
+/* =====================================================
+09. MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+  #wimo .tk-experience {
+    padding: 75px 0 85px;
+  }
+
+  #wimo .tk-experience .tk-section-heading {
+    margin-bottom: 40px;
+  }
+
+  #wimo .tk-experience .tk-section-heading h2 {
+    font-size: clamp(2rem, 7vw, 2.8rem);
+  }
+
+  #wimo .tk-experience .tk-section-heading h2 span::after {
+    height: 6px;
+  }
+
+  #wimo .tk-experience .tk-section-heading p {
+    font-size: 1rem;
+  }
+
+  #wimo .tk-experience-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  #wimo .tk-experience-card-featured {
+    grid-column: auto;
+
+    display: flex;
+  }
+
+  #wimo .tk-experience-card-featured .tk-experience-image {
+    height: 260px;
+    min-height: 0;
+    border-radius: 0 0 24px 24px;
+  }
+
+  #wimo .tk-experience-image {
+    height: 240px;
+  }
+
+  #wimo .tk-experience-content,
+  #wimo .tk-experience-card-featured .tk-experience-content {
+    padding: 24px 25px 28px;
+  }
+
+  #wimo .tk-experience-card-featured .tk-experience-content h3 {
+    font-size: var(--fs-h3);
+  }
+
+}
+
+
+/* =====================================================
+10. SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+  #wimo .tk-experience {
+    padding: 65px 0 70px;
+  }
+
+  #wimo .tk-experience .tk-section-heading {
+    margin-bottom: 32px;
+  }
+
+  #wimo .tk-experience .tk-section-heading h2 {
+    font-size: 2rem;
+  }
+
+  #wimo .tk-experience .tk-section-heading p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  #wimo .tk-experience-grid {
+    gap: 16px;
+  }
+
+  #wimo .tk-experience-card {
+    border-radius: 24px;
+  }
+
+  #wimo .tk-experience-image,
+  #wimo .tk-experience-card-featured .tk-experience-image {
+    height: 215px;
+    border-radius: 0 0 20px 20px;
+  }
+
+  #wimo .tk-experience-content,
+  #wimo .tk-experience-card-featured .tk-experience-content {
+    padding: 22px;
+  }
+
+  #wimo .tk-experience-content h3 {
+    font-size: 1.2rem;
+  }
+
+  #wimo .tk-experience-content p {
+    font-size: 0.95rem;
+  }
+
+}
+
+
+/* =====================================================
+11. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #wimo .tk-experience *,
+  #wimo .tk-experience *::before,
+  #wimo .tk-experience *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+}
+/* =====================================================
+   WIJANA PRESCHOOL & KINDERGARTEN
+   OUR PROGRAMS SECTION
+   Design: Modern Playful Education (Brand Aligned)
+===================================================== */
+
+
+/* =====================================================
+1. PROGRAMS BASE
+===================================================== */
+
+#wimo .tk-programs {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 110px 0 115px;
+
+  background: var(--color-surface-soft);
+  color: var(--color-text);
+}
+
+
+/* =====================================================
+02. SECTION HEADING
+===================================================== */
+
+#wimo .tk-programs .tk-section-heading {
+  max-width: 720px;
+  margin: 0 auto 60px;
+
+  text-align: center;
+}
+
+#wimo .tk-programs .tk-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 20px;
+  padding: 9px 18px;
+
+  background: var(--color-white);
+  border: 1.5px solid var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-primary);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(0, 68, 131, 0.05);
+}
+
+#wimo .tk-programs .tk-section-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+}
+
+#wimo .tk-programs .tk-section-heading h2 {
+  margin: 0 0 20px;
+
+  color: var(--color-primary-dark);
+  font-family: var(--font-header);
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+#wimo .tk-programs .tk-section-heading h2 span {
+  position: relative;
+  display: inline-block;
+
+  color: var(--color-primary);
+}
+
+#wimo .tk-programs .tk-section-heading h2 span::after {
+  content: "";
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  bottom: -4px;
+  height: 8px;
+
+  background: var(--color-secondary-light);
+  border-radius: var(--radius-full);
+  z-index: -1;
+}
+
+#wimo .tk-programs .tk-section-heading p {
+  max-width: 620px;
+  margin: 0 auto;
+
+  color: var(--color-text-soft);
+  font-size: var(--fs-lead);
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+03. PROGRAM GRID
+===================================================== */
+
+#wimo .tk-program-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  align-items: stretch;
+  gap: 22px;
+}
+
+
+/* =====================================================
+04. PROGRAM CARD
+===================================================== */
+
+#wimo .tk-program-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  overflow: hidden;
+
+  background: var(--color-white);
+  border: 2px solid var(--color-secondary-light);
+  border-radius: 28px;
+  box-shadow: var(--shadow-sm);
+
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.35s ease,
+              border-color 0.35s ease;
+}
+
+#wimo .tk-program-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--color-secondary);
+  box-shadow: var(--shadow-premium-hover);
+}
+
+
+/* =====================================================
+05. PROGRAM IMAGE
+===================================================== */
+
+#wimo .tk-program-image {
+  position: relative;
+  overflow: hidden;
+
+  width: 100%;
+  height: 225px;
+
+  background: var(--color-secondary-light);
+  border-radius: 0 0 22px 22px;
+}
+
+#wimo .tk-program-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.7s ease;
+}
+
+#wimo .tk-program-card:hover .tk-program-image img {
+  transform: scale(1.05);
+}
+
+
+/* =====================================================
+06. PROGRAM LOGO — PNG
+===================================================== */
+
+#wimo .tk-program-logo {
+  position: relative;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 76px;
+  height: 76px;
+
+  flex-shrink: 0;
+
+  margin: -38px 20px 0 auto;
+  padding: 2px;
+
+  background: var(--color-white);
+  border: 3px solid var(--color-secondary-light);
+  border-radius: 20px;
+
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-program-card:hover .tk-program-logo {
+  transform: translateY(-3px) rotate(-4deg);
+}
+
+#wimo .tk-program-logo img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+
+/* =====================================================
+07. PROGRAM CATEGORY & CONTENT
+===================================================== */
+
+#wimo .tk-program-content {
+  flex: 1;
+
+  padding: 14px 22px 28px;
+}
+
+#wimo .tk-program-category {
+  display: inline-flex;
+  align-items: center;
+
+  margin-bottom: 12px;
+  padding: 5px 12px;
+
+  background: var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-primary);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+#wimo .tk-program-content h3 {
+  margin: 0 0 12px;
+
+  color: var(--color-primary-dark);
+  font-family: var(--font-header);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+#wimo .tk-program-content p {
+  margin: 0;
+
+  color: var(--color-text-soft);
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+
+
+/* =====================================================
+08. PROGRAM STICKER — WICARE
+===================================================== */
+
+#wimo .tk-program-sticker {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 9px 14px;
+
+  background: var(--color-primary);
+  border: 3px solid var(--color-white);
+  border-radius: var(--radius-full);
+
+  color: var(--color-white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+
+  box-shadow: 0 6px 16px rgba(0, 68, 131, 0.22);
+
+  transform: rotate(-3deg);
+}
+
+#wimo .tk-program-sticker svg {
+  display: block;
+
+  width: 15px;
+  height: 15px;
+
+  flex-shrink: 0;
+  color: var(--color-yellow);
+}
+
+
+/* =====================================================
+09. PROGRAM CARD ACCENTS (BRAND ALIGNED)
+===================================================== */
+
+/* Cooking Day */
+
+#wimo .tk-program-card-orange {
+  border-top: 4px solid var(--color-secondary);
+}
+
+#wimo .tk-program-card-orange .tk-program-logo {
+  border-color: var(--color-secondary-light);
+}
+
+/* Life Skills */
+
+#wimo .tk-program-card-blue {
+  border-top: 4px solid var(--color-primary);
+}
+
+#wimo .tk-program-card-blue .tk-program-logo {
+  border-color: var(--color-secondary-light);
+}
+
+/* Vegeday */
+
+#wimo .tk-program-card-yellow {
+  border-top: 4px solid var(--color-secondary);
+}
+
+#wimo .tk-program-card-yellow .tk-program-category {
+  background: var(--color-yellow-light);
+  color: var(--color-primary-dark);
+}
+
+/* WiCare */
+
+#wimo .tk-program-card-wicare {
+  border-top: 4px solid var(--color-primary);
+  border-color: var(--color-secondary);
+}
+
+#wimo .tk-program-card-wicare .tk-program-category {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+#wimo .tk-program-card-wicare .tk-program-logo {
+  border-color: var(--color-primary);
+}
+
+
+
+/* PROGRAM ACTION */
+#wimo .tk-program-action {
+  display: flex;
+  justify-content: center;
+  margin-top: 48px;
+}
+
+#wimo .tk-program-action .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  gap: 12px;
+  padding: 14px 24px;
+  font-size: var(--fs-body);
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition-premium);
+}
+
+#wimo .tk-program-action .btn svg {
+  width: 18px;
+  height: 18px;
+  transition: transform .3s ease;
+}
+
+#wimo .tk-program-action .btn:hover svg {
+  transform: translateX(5px);
+}
+
+@media (max-width: 576px) {
+  #wimo .tk-program-action {
+    margin-top: 32px;
+  }
+
+  #wimo .tk-program-action .btn {
+    width: 100%;
+    padding: 14px 18px;
+  }
+}
+
+
+
+/* =====================================================
+11. TABLET
+===================================================== */
+
+@media (max-width: 1100px) {
+
+  #wimo .tk-programs {
+    padding: 90px 0 100px;
+  }
+
+  #wimo .tk-program-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  #wimo .tk-program-image {
+    height: 250px;
+  }
+
+  #wimo .tk-program-content {
+    padding: 16px 25px 28px;
+  }
+
+  #wimo .tk-program-content h3 {
+    font-size: 1.25rem;
+  }
+
+  #wimo .tk-program-content p {
+    font-size: 0.95rem;
+  }
+
+  #wimo .tk-program-note {
+    border-radius: 24px;
+  }
+
+}
+
+
+/* =====================================================
+12. MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+  #wimo .tk-programs {
+    padding: 75px 0 85px;
+  }
+
+  #wimo .tk-programs .tk-section-heading {
+    margin-bottom: 40px;
+  }
+
+  #wimo .tk-programs .tk-section-heading h2 {
+    font-size: clamp(2rem, 7vw, 2.8rem);
+  }
+
+  #wimo .tk-programs .tk-section-heading h2 span::after {
+    height: 6px;
+  }
+
+  #wimo .tk-programs .tk-section-heading p {
+    font-size: 1rem;
+  }
+
+  #wimo .tk-program-grid {
+    gap: 18px;
+  }
+
+  #wimo .tk-program-image {
+    height: 230px;
+  }
+
+  #wimo .tk-program-logo {
+    width: 72px;
+    height: 72px;
+
+    margin-top: -36px;
+  }
+
+  #wimo .tk-program-content {
+    padding: 16px 22px 25px;
+  }
+
+  #wimo .tk-program-sticker {
+    top: 13px;
+    left: 13px;
+
+    padding: 8px 12px;
+    font-size: 0.65rem;
+  }
+
+  #wimo .tk-program-note {
+    margin-top: 36px;
+    border-radius: 22px;
+  }
+
+}
+
+
+/* =====================================================
+13. SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+  #wimo .tk-programs {
+    padding: 65px 0 70px;
+  }
+
+  #wimo .tk-programs .tk-section-heading {
+    margin-bottom: 32px;
+  }
+
+  #wimo .tk-programs .tk-section-heading h2 {
+    font-size: 2rem;
+  }
+
+  #wimo .tk-programs .tk-section-heading p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  #wimo .tk-program-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+
+    max-width: 430px;
+    margin: 0 auto;
+  }
+
+  #wimo .tk-program-card {
+    border-radius: 24px;
+  }
+
+  #wimo .tk-program-image {
+    height: 235px;
+    border-radius: 0 0 20px 20px;
+  }
+
+  #wimo .tk-program-logo {
+    width: 70px;
+    height: 70px;
+
+    margin-right: 19px;
+    margin-top: -35px;
+  }
+
+  #wimo .tk-program-content {
+    padding: 16px 21px 25px;
+  }
+
+  #wimo .tk-program-content h3 {
+    font-size: 1.2rem;
+  }
+
+  #wimo .tk-program-content p {
+    font-size: 0.95rem;
+  }
+
+  #wimo .tk-program-sticker {
+    top: 12px;
+    left: 12px;
+  }
+
+  #wimo .tk-program-note {
+    flex-direction: column;
+    padding: 18px;
+    gap: 10px;
+  }
+
+  #wimo .tk-program-note p {
+    font-size: 0.9rem;
+  }
+
+}
+
+
+/* =====================================================
+14. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #wimo .tk-programs *,
+  #wimo .tk-programs *::before,
+  #wimo .tk-programs *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+}
+
+/* =====================================================
+   WIJANA PRESCHOOL & KINDERGARTEN
+   GROWING TOGETHER SECTION
+   Design: Modern Playful Education (Brand Aligned)
+===================================================== */
+
+
+/* =====================================================
+1. GROWING BASE
+===================================================== */
+
+#wimo .tk-growing {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 110px 0 115px;
+
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+
+/* =====================================================
+02. GRID LAYOUT
+===================================================== */
+
+#wimo .tk-growing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+  gap: 80px;
+}
+
+
+/* =====================================================
+03. CONTENT AREA
+===================================================== */
+
+#wimo .tk-growing-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 560px;
+}
+
+#wimo .tk-growing-content .tk-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 20px;
+  padding: 9px 18px;
+
+  background: var(--color-surface-soft);
+  border: 1.5px solid var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-primary);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(0, 68, 131, 0.05);
+}
+
+#wimo .tk-growing-content .tk-section-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+}
+
+#wimo .tk-growing-content h2 {
+  margin: 0 0 24px;
+
+  color: var(--color-primary-dark);
+  font-family: var(--font-header);
+  font-size: var(--fs-h1);
+  line-height: var(--lh-tight);
+  letter-spacing: -0.035em;
+  font-weight: 700;
+}
+
+#wimo .tk-growing-content h2 span {
+  position: relative;
+  display: inline-block;
+
+  color: var(--color-primary);
+}
+
+#wimo .tk-growing-content h2 span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 6%;
+  bottom: -4px;
+  height: 8px;
+
+  background: var(--color-secondary-light);
+  border-radius: var(--radius-full);
+  z-index: -1;
+}
+
+#wimo .tk-growing-content p {
+  margin: 0 0 16px;
+
+  color: var(--color-text-soft);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+}
+
+#wimo .tk-growing-content .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-top: 20px;
+  padding: 14px 26px;
+
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0, 68, 131, 0.14);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.25s ease;
+}
+
+#wimo .tk-growing-content .btn:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+#wimo .tk-growing-content .btn svg {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-growing-content .btn:hover svg {
+  transform: translateX(5px);
+}
+
+
+/* =====================================================
+04. VISUAL AREA
+===================================================== */
+
+#wimo .tk-growing-visual {
+  position: relative;
+  min-height: 500px;
+}
+
+#wimo .tk-growing-visual::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: -28px;
+  right: -24px;
+
+  width: 180px;
+  height: 180px;
+
+  background: var(--color-secondary-light);
+  opacity: 0.6;
+  border-radius: 58% 42% 64% 36%;
+  transform: rotate(24deg);
+  pointer-events: none;
+}
+
+#wimo .tk-growing-image-main {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
+
+  width: 78%;
+  height: 420px;
+  overflow: hidden;
+
+  border: 6px solid var(--color-surface-soft);
+  border-radius: 28px 44% 28px 44%;
+  background: var(--color-secondary-light);
+  box-shadow: var(--shadow-premium);
+}
+
+#wimo .tk-growing-image-main img,
+#wimo .tk-growing-image-secondary img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+#wimo .tk-growing-visual:hover .tk-growing-image-main img {
+  transform: scale(1.035);
+}
+
+#wimo .tk-growing-image-secondary {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  bottom: 0;
+
+  width: 48%;
+  height: 235px;
+  overflow: hidden;
+
+  border: 8px solid var(--color-white);
+  border-radius: 24px 60px 24px 24px;
+  background: var(--color-secondary-light);
+  box-shadow: var(--shadow-premium);
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-growing-visual:hover .tk-growing-image-secondary {
+  transform: translateY(-4px) rotate(-1.5deg);
+}
+
+
+/* =====================================================
+05. STICKER (DIE-CUT CRAFT STYLE)
+===================================================== */
+
+#wimo .tk-growing-sticker {
+  position: absolute;
+  z-index: 4;
+  right: 0;
+  bottom: 22px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 116px;
+  height: 116px;
+  padding: 12px;
+
+  border: 4px solid var(--color-white);
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: var(--color-white);
+  text-align: center;
+  box-shadow: var(--shadow-premium);
+  transform: rotate(8deg);
+  animation: tkGrowingFloat 5s ease-in-out infinite;
+}
+
+#wimo .tk-growing-sticker svg {
+  width: 22px;
+  height: 22px;
+  margin-bottom: 5px;
+  color: var(--color-yellow);
+}
+
+#wimo .tk-growing-sticker strong {
+  font-family: var(--font-header);
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+#wimo .tk-growing-sticker small {
+  margin-top: 3px;
+  color: var(--color-secondary-light);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+
+/* =====================================================
+KEYFRAMES
+===================================================== */
+
+@keyframes tkGrowingFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(8deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(11deg);
+  }
+}
+
+
+/* =====================================================
+06. TABLET
+===================================================== */
+
+@media (max-width: 1024px) {
+  #wimo .tk-growing {
+    padding: 85px 0;
+  }
+
+  #wimo .tk-growing-grid {
+    gap: 45px;
+  }
+
+  #wimo .tk-growing-visual {
+    min-height: 420px;
+  }
+
+  #wimo .tk-growing-image-main {
+    height: 350px;
+  }
+
+  #wimo .tk-growing-image-secondary {
+    height: 190px;
+  }
+}
+
+
+/* =====================================================
+07. MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+  #wimo .tk-growing {
+    padding: 70px 0;
+  }
+
+  #wimo .tk-growing-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  #wimo .tk-growing-content {
+    max-width: 100%;
+  }
+
+  #wimo .tk-growing-content h2 {
+    font-size: var(--fs-h2);
+  }
+
+  #wimo .tk-growing-content h2 span::after {
+    height: 6px;
+  }
+
+  #wimo .tk-growing-visual {
+    min-height: 390px;
+  }
+
+  #wimo .tk-growing-image-main {
+    width: 82%;
+    height: 330px;
+  }
+
+  #wimo .tk-growing-image-secondary {
+    width: 48%;
+    height: 180px;
+  }
+
+  #wimo .tk-growing-sticker {
+    width: 98px;
+    height: 98px;
+    right: 0;
+    bottom: 15px;
+    border-width: 3px;
+  }
+}
+
+
+/* =====================================================
+08. SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+  #wimo .tk-growing-visual {
+    min-height: 330px;
+  }
+
+  #wimo .tk-growing-image-main {
+    height: 280px;
+  }
+
+  #wimo .tk-growing-image-secondary {
+    height: 150px;
+    border-width: 6px;
+  }
+
+  #wimo .tk-growing-sticker {
+    width: 86px;
+    height: 86px;
+  }
+
+  #wimo .tk-growing-sticker strong {
+    font-size: 11px;
+  }
+
+  #wimo .tk-growing-sticker small {
+    font-size: 10px;
+  }
+}
+
+
+/* =====================================================
+09. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  #wimo .tk-growing *,
+  #wimo .tk-growing *::before,
+  #wimo .tk-growing *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* =====================================================
+   WIJANA PRESCHOOL & KINDERGARTEN
+   SCHOOL LIFE SECTION
+   Design: Modern Playful Education (Brand Aligned)
+===================================================== */
+
+
+/* =====================================================
+1. SCHOOL LIFE BASE
+===================================================== */
+
+#wimo .tk-school-life {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 110px 0 115px;
+
+  background: var(--color-surface-soft);
+  color: var(--color-text);
+}
+
+
+/* =====================================================
+02. SECTION HEADING
+===================================================== */
+
+#wimo .tk-school-life .tk-section-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+
+  text-align: center;
+}
+
+#wimo .tk-school-life .tk-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 20px;
+  padding: 9px 18px;
+
+  background: var(--color-white);
+  border: 1.5px solid var(--color-secondary-light);
+  border-radius: var(--radius-full);
+
+  color: var(--color-primary);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(0, 68, 131, 0.05);
+}
+
+#wimo .tk-school-life .tk-section-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+}
+
+#wimo .tk-school-life .tk-section-heading h2 {
+  margin: 0 0 20px;
+
+  color: var(--color-primary-dark);
+  font-family: var(--font-header);
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+#wimo .tk-school-life .tk-section-heading h2 span {
+  position: relative;
+  display: inline-block;
+
+  color: var(--color-primary);
+}
+
+#wimo .tk-school-life .tk-section-heading h2 span::after {
+  content: "";
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  bottom: -4px;
+  height: 8px;
+
+  background: var(--color-secondary-light);
+  border-radius: var(--radius-full);
+  z-index: -1;
+}
+
+#wimo .tk-school-life .tk-section-heading p {
+  max-width: 620px;
+  margin: 0 auto;
+
+  color: var(--color-text-soft);
+  font-size: var(--fs-lead);
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+03. GALLERY GRID
+===================================================== */
+
+#wimo .tk-school-gallery {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr 1fr;
+  grid-template-rows: 235px 235px;
+  gap: 20px;
+}
+
+#wimo .tk-school-item {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+
+  border: 4px solid var(--color-white);
+  border-radius: 26px;
+  background: var(--color-primary-dark);
+  box-shadow: var(--shadow-sm);
+
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.35s ease,
+              border-color 0.35s ease;
+}
+
+#wimo .tk-school-item:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-secondary-light);
+  box-shadow: var(--shadow-premium);
+}
+
+#wimo .tk-school-item-large {
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+#wimo .tk-school-item-top {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+#wimo .tk-school-item-bottom {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+#wimo .tk-school-item-wide {
+  grid-column: 3;
+  grid-row: 1 / 3;
+}
+
+#wimo .tk-school-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+#wimo .tk-school-item:hover img {
+  transform: scale(1.06);
+}
+
+
+/* =====================================================
+04. IMAGE CAPTION
+===================================================== */
+
+#wimo .tk-school-item::after {
+  content: "";
+  position: absolute;
+  inset: 38% 0 0;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(0, 35, 68, 0.82)
+  );
+  pointer-events: none;
+}
+
+#wimo .tk-school-item figcaption {
+  position: absolute;
+  z-index: 1;
+  left: 20px;
+  right: 18px;
+  bottom: 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: var(--color-white);
+}
+
+#wimo .tk-school-item figcaption span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+
+  background: var(--color-primary);
+  border: 2px solid var(--color-white);
+  border-radius: 50%;
+
+  color: var(--color-yellow);
+  font-family: var(--font-header);
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-school-item:hover figcaption span {
+  transform: scale(1.1) rotate(-6deg);
+}
+
+#wimo .tk-school-item figcaption strong {
+  font-family: var(--font-header);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-shadow: 0 2px 6px rgba(0, 20, 45, 0.35);
+}
+
+
+/* =====================================================
+05. TABLET
+===================================================== */
+
+@media (max-width: 1024px) {
+  #wimo .tk-school-life {
+    padding: 85px 0;
+  }
+
+  #wimo .tk-school-gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 320px 220px;
+    gap: 16px;
+  }
+
+  #wimo .tk-school-item-large {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  #wimo .tk-school-item-top {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  #wimo .tk-school-item-bottom {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  #wimo .tk-school-item-wide {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+
+
+/* =====================================================
+06. MOBILE
+===================================================== */
+
+@media (max-width: 576px) {
+  #wimo .tk-school-life {
+    padding: 70px 0;
+  }
+
+  #wimo .tk-school-life .tk-section-heading {
+    margin-bottom: 35px;
+  }
+
+  #wimo .tk-school-life .tk-section-heading h2 {
+    font-size: clamp(2rem, 7vw, 2.8rem);
+  }
+
+  #wimo .tk-school-life .tk-section-heading h2 span::after {
+    height: 6px;
+  }
+
+  #wimo .tk-school-gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 230px 175px 175px;
+    gap: 12px;
+  }
+
+  #wimo .tk-school-item {
+    border-width: 3px;
+    border-radius: 20px;
+  }
+
+  #wimo .tk-school-item-large {
+    grid-column: 1 / 3;
+    grid-row: 1;
+  }
+
+  #wimo .tk-school-item-top {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  #wimo .tk-school-item-bottom {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  #wimo .tk-school-item-wide {
+    grid-column: 1 / 3;
+    grid-row: 3;
+  }
+
+  #wimo .tk-school-item figcaption {
+    left: 12px;
+    right: 10px;
+    bottom: 12px;
+    gap: 8px;
+  }
+
+  #wimo .tk-school-item figcaption span {
+    width: 26px;
+    height: 26px;
+    font-size: 9px;
+  }
+
+  #wimo .tk-school-item figcaption strong {
+    font-size: 12px;
+  }
+}
+
+
+/* =====================================================
+07. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  #wimo .tk-school-life *,
+  #wimo .tk-school-life *::before,
+  #wimo .tk-school-life *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* =====================================================
+   WIJANA PRESCHOOL & KINDERGARTEN
+   ADMISSION CTA SECTION
+   Design: Modern Playful Education (Brand Aligned)
+===================================================== */
+
+
+/* =====================================================
+1. ADMISSION BASE
+===================================================== */
+
+#wimo .tk-admission {
+  position: relative;
+  isolation: isolate;
+  padding: 95px 0 105px;
+  overflow: hidden;
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+#wimo .tk-admission-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 55px;
+
+  padding: 65px;
+  overflow: hidden;
+
+  border: 4px solid var(--color-secondary-light);
+  border-radius: 32px;
+  background: var(--color-gradient);
+  color: var(--color-white);
+  box-shadow: var(--shadow-premium);
+}
+
+/* Gelembung latar belakang halus di dalam kartu CTA */
+#wimo .tk-admission-card::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: -80px;
+  left: -60px;
+
+  width: 260px;
+  height: 260px;
+
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 58% 42% 64% 36%;
+  pointer-events: none;
+}
+
+
+/* =====================================================
+02. CONTENT AREA
+===================================================== */
+
+#wimo .tk-admission-content {
+  position: relative;
+  z-index: 2;
+  max-width: 610px;
+}
+
+#wimo .tk-admission-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 22px;
+  padding: 8px 18px;
+
+  background: rgba(255, 255, 255, 0.14);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--radius-full);
+
+  color: var(--color-yellow);
+  font-family: var(--font-header);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+#wimo .tk-admission-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-yellow);
+}
+
+#wimo .tk-admission-content h2 {
+  margin: 0 0 24px;
+  color: var(--color-white);
+  font-family: var(--font-header);
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+  letter-spacing: -0.035em;
+}
+
+#wimo .tk-admission-content h2 span {
+  position: relative;
+  display: inline-block;
+  color: var(--color-yellow);
+}
+
+#wimo .tk-admission-content p {
+  max-width: 530px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+}
+
+
+/* =====================================================
+03. BUTTONS
+===================================================== */
+
+#wimo .tk-admission-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 34px;
+}
+
+#wimo .tk-admission-btn-primary,
+#wimo .tk-admission-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 52px;
+  padding: 14px 26px;
+
+  border: 2px solid transparent;
+  border-radius: var(--radius-full);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
+              background-color 0.25s ease,
+              border-color 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+/* Tombol Utama Putih Cerah dengan Teks Brand Primary */
+#wimo .tk-admission-btn-primary {
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+  box-shadow: 0 8px 20px rgba(0, 25, 55, 0.22);
+}
+
+#wimo .tk-admission-btn-primary:hover {
+  background: var(--color-secondary-light);
+  color: var(--color-primary-dark);
+  transform: translateY(-3px) scale(1.02);
+}
+
+#wimo .tk-admission-btn-primary svg {
+  width: 18px;
+  height: 18px;
+  color: var(--color-primary);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-admission-btn-primary:hover svg {
+  transform: translateX(5px);
+}
+
+/* Tombol Sekunder */
+#wimo .tk-admission-btn-secondary {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.55);
+  color: var(--color-white);
+}
+
+#wimo .tk-admission-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: var(--color-white);
+  transform: translateY(-3px);
+}
+
+
+/* =====================================================
+04. VISUAL AREA
+===================================================== */
+
+#wimo .tk-admission-visual {
+  position: relative;
+  z-index: 2;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#wimo .tk-admission-image {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 370px;
+  overflow: hidden;
+
+  border: 6px solid var(--color-white);
+  border-radius: 28px 42% 28px 42%;
+  background: var(--color-secondary);
+  box-shadow: 0 18px 36px rgba(0, 25, 55, 0.25);
+
+  transform: rotate(2deg);
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-admission-card:hover .tk-admission-image {
+  transform: rotate(0.5deg) scale(1.015);
+}
+
+#wimo .tk-admission-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+#wimo .tk-admission-card:hover .tk-admission-image img {
+  transform: scale(1.04);
+}
+
+
+/* =====================================================
+05. DECORATION
+===================================================== */
+
+#wimo .tk-admission-decoration {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+#wimo .tk-admission-decoration-one {
+  z-index: 1;
+  top: -6px;
+  right: -12px;
+  width: 92px;
+  height: 92px;
+  background: var(--color-secondary);
+  border: 4px solid rgba(255, 255, 255, 0.35);
+}
+
+#wimo .tk-admission-decoration-two {
+  z-index: 3;
+  bottom: 14px;
+  left: -16px;
+  width: 54px;
+  height: 54px;
+  background: var(--color-yellow);
+  border: 4px solid var(--color-white);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+}
+
+
+/* =====================================================
+06. IMAGE CAPTION (DIE-CUT BADGE STYLE)
+===================================================== */
+
+#wimo .tk-admission-caption {
+  position: absolute;
+  z-index: 4;
+  right: -15px;
+  bottom: -25px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+
+  padding: 15px 22px;
+  border: 3px solid var(--color-secondary-light);
+  border-radius: 20px;
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+  box-shadow: var(--shadow-premium);
+
+  transform: rotate(-2deg);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#wimo .tk-admission-card:hover .tk-admission-caption {
+  transform: rotate(0deg) translateY(-4px);
+}
+
+#wimo .tk-admission-caption strong {
+  color: var(--color-primary);
+  font-family: var(--font-header);
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+#wimo .tk-admission-caption span {
+  color: var(--color-text-soft);
+  font-size: 11.5px;
+  font-weight: 500;
+}
+
+
+/* =====================================================
+07. TABLET
+===================================================== */
+
+@media (max-width: 1024px) {
+  #wimo .tk-admission {
+    padding: 75px 0 85px;
+  }
+
+  #wimo .tk-admission-card {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 35px;
+    padding: 45px;
+  }
+
+  #wimo .tk-admission-visual {
+    min-height: 320px;
+  }
+
+  #wimo .tk-admission-image {
+    height: 300px;
+  }
+}
+
+
+/* =====================================================
+08. MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+  #wimo .tk-admission {
+    padding: 65px 0 75px;
+  }
+
+  #wimo .tk-admission-card {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 40px 28px;
+    border-radius: 28px;
+  }
+
+  #wimo .tk-admission-content h2 {
+    font-size: var(--fs-h2);
+  }
+
+  #wimo .tk-admission-visual {
+    min-height: 310px;
+    margin: 0 8px;
+  }
+
+  #wimo .tk-admission-image {
+    height: 290px;
+    border-width: 5px;
+  }
+
+  #wimo .tk-admission-caption {
+    right: -6px;
+    bottom: 0;
+  }
+}
+
+
+/* =====================================================
+09. SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+  #wimo .tk-admission-card {
+    padding: 32px 22px;
+    border-radius: 24px;
+  }
+
+  #wimo .tk-admission-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #wimo .tk-admission-btn-primary,
+  #wimo .tk-admission-btn-secondary {
+    width: 100%;
+  }
+
+  #wimo .tk-admission-visual {
+    min-height: 260px;
+  }
+
+  #wimo .tk-admission-image {
+    height: 245px;
+  }
+
+  #wimo .tk-admission-decoration-one {
+    width: 65px;
+    height: 65px;
+  }
+
+  #wimo .tk-admission-decoration-two {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+
+/* =====================================================
+10. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  #wimo .tk-admission *,
+  #wimo .tk-admission *::before,
+  #wimo .tk-admission *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

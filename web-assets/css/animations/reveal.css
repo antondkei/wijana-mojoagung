@@ -197,3 +197,234 @@ CIMEMATIC REVEAL (VERSI KEYFRAMES)
 .cine-stagger-group.is-visible .cine-stagger-item:nth-child(4) { animation-delay: 0.55s; }
 .cine-stagger-group.is-visible .cine-stagger-item:nth-child(5) { animation-delay: 0.7s; }
 .cine-stagger-group.is-visible .cine-stagger-item:nth-child(n+6) { animation-delay: 0.85s; }
+
+
+/* =====================================================
+   BOUNCE REVEAL — HIGH-SPEED IMPACT & REBOUND
+   Extension for existing Reveal Animation
+===================================================== */
+
+/* 1. Impact Bounce Keyframes (Fast Entry -> Hard Hit -> Rebound) */
+
+/* Reveal from bottom: Meluncur cepat ke atas -> membentur -> mental ke bawah -> diam */
+@keyframes bounceRevealUp {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scaleY(1.04) scaleX(0.97);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); /* Akselerasi cepat */
+  }
+
+  38% {
+    opacity: 1;
+    transform: translateY(0) scaleY(0.94) scaleX(1.03); /* Titik bentur + efek gepeng sesaat */
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1); /* Mental cepat */
+  }
+
+  62% {
+    transform: translateY(15px) scaleY(1.01) scaleX(0.99); /* Puncak pantulan balik */
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); /* Jatuh kembali */
+  }
+
+  78% {
+    transform: translateY(0) scaleY(0.98) scaleX(1.01); /* Benturan kedua */
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+
+  90% {
+    transform: translateY(4px) scale(1); /* Pantulan kecil */
+    animation-timing-function: ease-in;
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Reveal from left: Meluncur cepat dari kiri -> membentur -> mental ke kiri -> diam */
+@keyframes bounceRevealLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-60px) scaleX(1.04) scaleY(0.97);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+
+  38% {
+    opacity: 1;
+    transform: translateX(0) scaleX(0.94) scaleY(1.03);
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+
+  62% {
+    transform: translateX(-15px) scaleX(1.01) scaleY(0.99);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+
+  78% {
+    transform: translateX(0) scaleX(0.98) scaleY(1.01);
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+
+  90% {
+    transform: translateX(-4px) scale(1);
+    animation-timing-function: ease-in;
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+/* Reveal from right: Meluncur cepat dari kanan -> membentur -> mental ke kanan -> diam */
+@keyframes bounceRevealRight {
+  0% {
+    opacity: 0;
+    transform: translateX(60px) scaleX(1.04) scaleY(0.97);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+
+  38% {
+    opacity: 1;
+    transform: translateX(0) scaleX(0.94) scaleY(1.03);
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+
+  62% {
+    transform: translateX(15px) scaleX(1.01) scaleY(0.99);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+
+  78% {
+    transform: translateX(0) scaleX(0.98) scaleY(1.01);
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+
+  90% {
+    transform: translateX(4px) scale(1);
+    animation-timing-function: ease-in;
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+/* Optional: Pop Impact (Untuk Stiker / Badge Bulat) */
+@keyframes bounceRevealPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.45);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+
+  40% {
+    opacity: 1;
+    transform: scale(1.12); /* Membentur batas luar */
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+
+  65% {
+    transform: scale(0.93); /* Mental menyusut */
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+
+  82% {
+    transform: scale(1.03);
+    animation-timing-function: ease-out;
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* 2. Bounce Reveal Trigger */
+
+/* Default bounce: from bottom */
+.reveal.reveal-bounce.is-visible {
+  animation: bounceRevealUp 0.72s both;
+  will-change: transform, opacity;
+}
+
+/* Direction: Up */
+.reveal.reveal-bounce.reveal-up.is-visible {
+  animation-name: bounceRevealUp;
+}
+
+/* Direction: Left */
+.reveal.reveal-bounce.reveal-left.is-visible {
+  animation-name: bounceRevealLeft;
+}
+
+/* Direction: Right */
+.reveal.reveal-bounce.reveal-right.is-visible {
+  animation-name: bounceRevealRight;
+}
+
+/* Direction: Pop (Untuk Stiker / Ikon Bulat) */
+.reveal.reveal-bounce.reveal-pop.is-visible {
+  animation-name: bounceRevealPop;
+}
+
+
+/* 3. Bounce Delay Support */
+
+.reveal.reveal-bounce.delay-1 { animation-delay: 0.08s; }
+.reveal.reveal-bounce.delay-2 { animation-delay: 0.16s; }
+.reveal.reveal-bounce.delay-3 { animation-delay: 0.24s; }
+.reveal.reveal-bounce.delay-4 { animation-delay: 0.32s; }
+.reveal.reveal-bounce.delay-5 { animation-delay: 0.40s; }
+.reveal.reveal-bounce.delay-6 { animation-delay: 0.48s; }
+
+
+/* 4. Bounce Stagger */
+
+.stagger-group.stagger-bounce.is-visible .stagger-item {
+  animation: bounceRevealUp 0.72s both;
+  will-change: transform, opacity;
+}
+
+/* Automatic sequence */
+.stagger-group.stagger-bounce.is-visible .stagger-item:nth-child(1) {
+  animation-delay: 0.06s;
+}
+
+.stagger-group.stagger-bounce.is-visible .stagger-item:nth-child(2) {
+  animation-delay: 0.14s;
+}
+
+.stagger-group.stagger-bounce.is-visible .stagger-item:nth-child(3) {
+  animation-delay: 0.22s;
+}
+
+.stagger-group.stagger-bounce.is-visible .stagger-item:nth-child(4) {
+  animation-delay: 0.30s;
+}
+
+.stagger-group.stagger-bounce.is-visible .stagger-item:nth-child(5) {
+  animation-delay: 0.38s;
+}
+
+.stagger-group.stagger-bounce.is-visible .stagger-item:nth-child(n+6) {
+  animation-delay: 0.46s;
+}
+
+
+/* 5. Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .stagger-group .stagger-item,
+  .cine-reveal,
+  .cine-stagger-group .cine-stagger-item {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
