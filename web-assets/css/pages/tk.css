@@ -532,7 +532,7 @@ KEYFRAMES
 @media (max-width: 1024px) {
 
   #wimo .tk-hero {
-    padding: 80px 0 90px;
+    padding: 100px 0 90px;
   }
 
   #wimo .tk-hero-grid {
@@ -716,7 +716,7 @@ KEYFRAMES
 @media (max-width: 480px) {
 
   #wimo .tk-hero {
-    padding: 55px 0 65px;
+    padding: 100px 0 65px;
   }
 
   #wimo .tk-hero h1 {
