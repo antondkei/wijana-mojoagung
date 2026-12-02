@@ -3275,7 +3275,7 @@
 @media (max-width: 480px) {
 
   #wimo .sd-schoollife-gallery {
-    grid-template-rows: 260px 165px 165px;
+    grid-template-rows: 260px 165px;
     gap: 10px;
   }
 
