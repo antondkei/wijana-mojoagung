@@ -999,7 +999,7 @@
   overflow: hidden;
 
   color: var(--color-white);
-  background: var(--color-primary-dark);
+  background: var(--color-gradient);
 }
 
 #wimo .sd-belief-inner {
@@ -3199,7 +3199,7 @@
 
   #wimo .sd-schoollife-gallery {
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 300px 190px 190px;
+    grid-template-rows: 300px 190px;
     gap: 12px;
   }
 
@@ -3310,7 +3310,7 @@
   isolation: isolate;
   width: 100%;
   padding: 105px var(--gutter);
-  background: var(--color-primary-dark);
+  background: var(--color-gradient);
   overflow: hidden;
 }
 
