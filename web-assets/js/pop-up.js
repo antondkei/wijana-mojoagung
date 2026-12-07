@@ -22,7 +22,7 @@
         frequency: 1,
 
         // CTA destination
-        ctaUrl: 'https://wijanamojoagung.sch.id/daftar',
+        ctaUrl: 'https://wijanamojoagung.sch.id/spmb',
 
         // Campaign period
         // Leave empty for unlimited dates
